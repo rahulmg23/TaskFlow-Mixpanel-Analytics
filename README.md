@@ -180,7 +180,7 @@ TaskFlow (hypothetical SaaS project management tool) was experiencing:
 
 ---
 
-## 📈 Results & Impact
+## Results & Impact
 
 ### What I Built
 - ✅ **5-card Mixpanel dashboard** — Acquisition, Activation, Retention
@@ -209,7 +209,7 @@ TaskFlow (hypothetical SaaS project management tool) was experiencing:
 
 ---
 
-## 🎓 What I Learned
+##  What I Learned
 
 1. **Data import is 50% of the work.** Getting 1,964 events into Mixpanel correctly taught me more about schema design than any tutorial.
 
