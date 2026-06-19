@@ -76,12 +76,6 @@ TaskFlow (hypothetical SaaS project management tool) was experiencing:
 | **Timezone** | Asia/Kolkata (IST) |
 | **Data Type** | Events (CSV Import) |
 
-### Import Method
-- **Tool:** Mixpanel Google Sheets Import Extension
-- **Authentication:** Service Account (Project Token: `de23f15374fed0778a48a874a4e4e665`)
-- **Region:** US
-- **Sync:** One-time import (run once, sync hourly available)
-
 ---
 
 ## Tracking Plan
